@@ -13,11 +13,11 @@ I have used pretty much every admin panel in existence. I’ve even been content
 
 ## Here be dragons
 
-So you end up hacking your way around limitations, but down that path is nothing but a mess that have to wade through every time you upgrade.
+So you end up hacking your way around limitations, but down that path is nothing but a mess that you have to wade through every time you upgrade.
 
-Or you figure you might as well build the admin area yourself; “It’s just a bit of CRUD, how hard can to be?”. Been there, done that, and it inevitably leads to a bunch of ugly, almost usable pages where you have to know exactly what buttons to touch and which melt everything down.
+Or you figure you might as well build the admin area yourself; “It’s just a bit of CRUD, how hard can it be?”. Been there, done that, and it inevitably leads to a bunch of ugly, almost usable pages where you have to know exactly what buttons to touch and which melt everything down.
 
-In my experience, admin sections end up a neglected, desolate place, where only the initiared dare thread. That’s a shame.
+In my experience, admin sections end up a neglected, desolate place, where only the initiated dare thread. That’s a shame.
 
 ## Your admins deserve better
 
@@ -39,7 +39,7 @@ Because yes, this is paid software. We want Uchi to stick around, and after you�
 
 An admin area your admins actually want to use, that has the features they need without pointless extras, and that you don’t have to maintain or waste tokens on.
 
-## Our you could just settle
+## Or you could just settle
 
 I get it. This isn’t exactly an area where you want to invest your time and focus. Admins can settle for whatever you tell them to, customers are the ones that matter. Right?
 
