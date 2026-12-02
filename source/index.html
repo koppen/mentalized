@@ -21,9 +21,11 @@ title: "The collected ramblings of Jakob Skjerning"
 
   {{ site.posts.first.excerpt }}
 
-  <div class="more">
-    <a href="{{ site.posts.first.url }}" title="Read '{{ site.posts.first.title }}'">Read the entire entry</a>
-  </div>
+  {% if site.posts.first.content contains site.excerpt_separator %}
+    <div class="more">
+      <a href="{{ site.posts.first.url }}" title="Read '{{ site.posts.first.title }}'">Read the entire entry</a>
+    </div>
+  {% endif %}
 </article>
 
 <section class="entries double columns">
