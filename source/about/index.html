@@ -2,7 +2,42 @@
 layout: default
 description: "Jakob Skjerning is a seasoned web developer, Ruby on Rails expert, and digital agency owner from Denmark. He also describes himself in third person."
 title: "Jakob Skjerning, developer, geek, owner"
+seo:
+  type: WebPage
 ---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "{{ page.url | absolute_url }}",
+  "url": "{{ page.url | absolute_url }}",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ page.url | absolute_url }}#person",
+    "name": "Jakob Skjerning",
+    "url": "{{ page.url | absolute_url }}",
+    "email": "mailto:jakob@mentalized.net",
+    "jobTitle": "CEO and founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Substance Lab",
+      "url": "https://substancelab.com"
+    },
+    "knowsAbout": ["Web development", "Ruby", "Ruby on Rails"],
+    "sameAs": [
+      "https://bsky.app/profile/jakobs.bsky.social",
+      "https://flickr.com/jakobs",
+      "https://github.com/koppen",
+      "https://substancelab.dk/people/jakob/",
+      "https://www.linkedin.com/in/jakobskjerning/",
+      "https://www.uchiadmin.com/blog/authors/jakob-skjerning"
+    ]
+  }
+}
+</script>
 
 <article>
   <h1>Jakob Skjerning</h1>
