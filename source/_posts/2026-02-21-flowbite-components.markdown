@@ -1,6 +1,7 @@
 ---
 title: "Announcing Flowbite Components for Rails"
 categories:
+- flowbite-components
 - programming
 - projects
 - technology
