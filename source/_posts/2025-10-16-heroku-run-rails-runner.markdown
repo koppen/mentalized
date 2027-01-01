@@ -22,7 +22,7 @@ puts Rails.env
 
 Running this with just `ruby` gives an error:
 
-```ruby
+```bash
 $ ruby hi.rb
 hi.rb:1:in `<main>': uninitialized constant Rails (NameError)
 
@@ -32,7 +32,7 @@ puts Rails.env
 
 This makes sense, since `Rails` isn’t loaded. That’s where `rails runner` steps up and ensures the full Rails environment is loaded:
 
-```ruby
+```bash
 $ rails runner hi.rb
 development
 ```
@@ -41,14 +41,14 @@ Pretty helpful!
 
 `rails runner` doesn’t only run scripts from disk, it also has a few other tricks up its sleeve. For example, you could pass the code directly:
 
-```ruby
+```bash
 $ rails runner "puts Rails.env"
 development
 ```
 
 or you can pipe the Ruby code to `rails runner` - note the little `-` at the end of the command there, that means read the script from stdin.
 
-```ruby
+```bash
 $ cat hi.rb | rails runner
 development
 ```
@@ -57,7 +57,7 @@ development
 
 [Heroku's CLI](https://devcenter.heroku.com/articles/heroku-cli) has a function similar to `rails runner`, namely `heroku run`.
 
-```ruby
+```bash
 Usage: heroku run COMMAND
 
 Example: heroku run bash
@@ -65,7 +65,7 @@ Example: heroku run bash
 
 That allows you to run a one-off process inside a Heroku dyno. Say, if we needed to run migrations on Heroku we could do
 
-```ruby
+```bash
 $ heroku run rails db:migrate
 ```
 
@@ -75,7 +75,7 @@ Also pretty helpful!
 
 Let’s combine those! `heroku run` runs any process, what if that process was `rails runner`?
 
-```ruby
+```bash
 $ heroku run 'rails runner "puts Rails.env"'
 ```
 
@@ -85,7 +85,7 @@ We do have to be fairly vigilant about placing our quotation marks so the correc
 
 But can we pipe a script to `rails runner` and have `heroku run` run it in a dyno? I am so glad you asked! Yes, we can. `heroku run` forwards stdin to the process being run, so we can do
 
-```ruby
+```bash
 $ echo "puts Rails.env" | heroku run "rails runner -"
 Running rails runner - on ⬢ some-app... up, run.7413
 puts Rails.env
@@ -94,7 +94,7 @@ production
 
 Note how the script/stdin is echoed back to us, which gets annoying for longer scripts. To avoid this we could use the `--no-tty` flag:
 
-```ruby
+```bash
 $ echo "puts Rails.env" | heroku run --no-tty "rails runner -"
 Running rails runner - on ⬢ some-app... up, run.9354
 production
@@ -104,7 +104,7 @@ production
 
 This leads us to the natural conclusion of all the above. In order to run a one-off script in a Heroku dyno with your Rails application environment loaded without having to add it to git and deploy, you can run it like so:
 
-```ruby
+```bash
 $ cat hi.rb | heroku run --no-tty "rails runner -"
 Running rails runner - on ⬢ some-app... up, run.1846
 production
