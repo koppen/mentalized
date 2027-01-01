@@ -6,10 +6,10 @@ categories:
 - projects
 - technology
 description: "Announcing our UI component library: A set of view components based on Flowbite."
-date: 2026-02-21
+last_modified_at: 2027-01-01
 ---
 
-[We](https://substancelab.dk)'re open sourcing our Flowbite component library, a set of view components, we're using in [Front Lobby](https://www.frontlobby.dk), [Skrift](https://www.skrift.eu), and a bunch of other projects, both internal and external.
+We're open sourcing [our Flowbite component library](https://flowbite-components.substancelab.com/), a set of view components, we're using in [Front Lobby](https://www.frontlobby.dk), [Skrift](https://www.skrift.eu), and a bunch of other projects, both internal and external.
 
 <!--more-->
 
@@ -70,6 +70,8 @@ Outside of that, I like the look and feel. Their [semantic classes](https://flow
 Today, we're officially releasing v0.2. Why not v1? We're still polishing and tweaking the API, so I am reluctant to commit to a v1 just yet.
 
 Also, we're really far behind the [full set of components](https://flowbite.com/docs/components/accordion/). I mean, [we only have 9 so far](https://flowbite-components.substancelab.com/docs/components/Flowbite), which doesn't really warrant a v1.
+
+**Added 2027-01-01**: As of [v0.5](https://rubygems.org/gems/flowbite-components/versions/0.5.0) we're now up to 18 components, counting the [9 different `Input`](https://flowbite-components.substancelab.com/docs/components/Flowbite::Input) field variants as one.
 
 ## The future
 
