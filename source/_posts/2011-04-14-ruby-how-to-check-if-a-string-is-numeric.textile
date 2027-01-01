@@ -61,7 +61,7 @@ In short, to check if a string is a numeric value, use this method:
 
 bc(ruby). class String
   def numeric?
-    Float(self, exception: false)
+    Float(self, exception: false) != nil
   end
 end
 
