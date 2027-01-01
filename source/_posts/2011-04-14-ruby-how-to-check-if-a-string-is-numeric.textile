@@ -7,6 +7,7 @@ categories:
 - Rails
 - programming
 description: "In this article we'll dig into how you might check if a given String value is really a numeric value."
+last_modified_at: "2027-01-01"
 ---
 Finally, a technical article... This one caused by a seemingly simple question on Stack Overflow, asking how to "Test if string is a number":http://stackoverflow.com/questions/5661466/test-if-string-is-a-number-in-ruby-on-rails/5661695.
 
@@ -16,12 +17,11 @@ For those who just want the answer: As far as I can tell, the best method is the
 
 bc(ruby). class String
   def numeric?
-    Float(self) != nil rescue false
+    Float(self, exception: false) != nil
   end
 end
 
 If you want some more details, continue reading.
-
 
 <!--more-->
 
@@ -43,21 +43,17 @@ bc(ruby). "42".numeric? #=> true
 
 As far as I can tell, that's what we want. Are there any cases I've missed?
 
-h2. Performance
+h2. Alternative approaches
 
-The method uses a rescue clause, basically for flow control. In addition to this being a dubious practice at best, it is not the best-performing method. In raw numbers it takes more than 10 times as long to handle a failing case than a successful one (on Ruby 1.8.7).
+h3. Using a regular expression
 
-This causes some people to suggest a regular expression driven approach instead.
-
-h2. Using a regular expression
-
-Digging around on the interwebs I found a regex discussed on "RailsForum":http://railsforum.com/viewtopic.php?id=19081 that we can use - at least after modifying it somewhat:
+Digging around on the interwebs I found a regex that we can use - at least after modifying it somewhat:
 
 bc(ruby). def numeric?
   match(/\A[+-]?\d+?(_?\d+)*(\.\d+e?\d*)?\Z/) == nil ? false : true
 end
 
-This behaves as expected. Unfortunately, it is awfully slow for failing strings, way worse than using the Float rescue method above.
+This behaves as expected. Unfortunately, it is awfully slow for failing strings.
 
 h2. Conclusion
 
@@ -65,7 +61,7 @@ In short, to check if a string is a numeric value, use this method:
 
 bc(ruby). class String
   def numeric?
-    Float(self) != nil rescue false
+    Float(self, exception: false)
   end
 end
 
