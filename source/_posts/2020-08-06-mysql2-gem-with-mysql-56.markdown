@@ -5,11 +5,10 @@ categories:
 description: "If you get an 'unknown option '--include' message when installing the mysql2, this might just be the fix."
 ---
 
-This is one of those posts that's written as my extended memory. I ran into an
-issue trying to install the [mysql2 gem](https://rubygems.org/gems/mysql2) on a
-client project today running [MySQL](https://www.mysql.com/) 5.6 (yeah yeah, I
-know). The root issue wasn't immediately obvious, but I managed to find a
-workaround.
+I ran into an issue trying to install the [mysql2
+gem](https://rubygems.org/gems/mysql2) on a client project running [MySQL](https://www.mysql.com/) 5.6 (yeah yeah, I know): `mysql_config: unknown option '--include'`.
+
+The root issue wasn't immediately obvious, but I managed to find a workaround, adding `--with-mysql-config` to the `gem` command.
 
 <!--more-->
 

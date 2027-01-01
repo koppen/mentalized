@@ -7,7 +7,9 @@ categories:
 description: "This is how we found and fixed 'Incorrect string value' errors after adding support for emojis to our MySQL 8 database."
 ---
 
-Running a fairly old application with a similarily old MySQL database is a source of neverending challenges. These are my notes from trying to make a Rails 7 application backed by a MySQL 8 database support emojis.
+Running a fairly old application with a similarily old MySQL database is a source of neverending challenges. Supporting emojis is just one of them.
+
+Turns out, adding `?encoding=utf8mb4` to `DATABASE_URL` variable is the magic trick that fixes `Mysql2::Error: Incorrect string value: '\xF0\x9D\x97\xA5\...'` in MySQL 8.
 
 <!--more-->
 

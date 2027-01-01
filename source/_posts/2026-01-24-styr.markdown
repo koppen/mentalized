@@ -9,7 +9,7 @@ description: "We've built a small utility that makes it super simple to access a
 
 Ever needed to run some maintenance task in your production environment? For me this always triggers a bunch of questions: What's that hostname again? What user should I log in as? And where did we deploy the application?
 
-[We](https://substancelab.com)'ve built [styr](https://github.com/substancelab/styr) to answer those questions and ease the pain.
+[We](https://substancelab.com) built [styr](https://github.com/substancelab/styr) - a CLI that runs commands on your deployed apps, whether on Heroku or over SSH.
 
 <!--more-->
 
