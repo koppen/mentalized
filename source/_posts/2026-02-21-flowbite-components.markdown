@@ -13,7 +13,7 @@ We're open sourcing [our Flowbite component library](https://flowbite-components
 
 <!--more-->
 
-These days there's no shortage of UI kits for Rails. It seems [everybody](https://railsui.com/) [is building](https://railsdesigner.com/components/) [their own](https://railsblocks.com/) [design system](https://instrumental.dev/docs/ui-components) and selling a [component library](https://nitrokit.dev/) on top of it. We aren't that ambitious; we just want a gem we can include in all our projects and be off to the races, preferably open source so we don't have to bother with private gems.
+These days there's no shortage of UI kits for Rails. It seems [everybody](https://railsui.com/) [is building](https://railsdesigner.com/components/) [their own](https://railsblocks.com/) design system and selling a [component library](https://nitrokit.dev/) on top of it. We aren't that ambitious; we just want a gem we can include in all our projects and be off to the races, preferably open source so we don't have to bother with private gems.
 
 Enter [flowbite-components](https://flowbite-components.substancelab.com): UI components for your [Rails](https://rubyonrails.org) application, built on [ViewComponent](https://viewcomponent.org/), [Tailwind](https://tailwindcss.com), and [Flowbite](https://flowbite.com), licensed under an MIT license, and ready to use today.
 

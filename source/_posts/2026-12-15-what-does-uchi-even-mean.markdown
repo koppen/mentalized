@@ -26,7 +26,7 @@ Every web application has two sides. There's the part your customers see, the so
 
 ## Uchi is the inside of your Rails app
 
-It also describes how Uchi fits into your [Rails](https://www.rubyonrails.org) application: It isn't a separate service bolted onto your app - It lives inside your Rails application and is just Rails. Your models, your conventions, your code, your home.
+It also describes how Uchi fits into your [Rails](https://rubyonrails.org) application: It isn't a separate service bolted onto your app - It lives inside your Rails application and is just Rails. Your models, your conventions, your code, your home.
 
 So that's the name: The inside of your app, where your own people work.
 

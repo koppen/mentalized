@@ -9,11 +9,11 @@ categories:
 description: "In this article we'll dig into how you might check if a given String value is really a numeric value."
 last_modified_at: "2027-01-01"
 ---
-Finally, a technical article... This one caused by a seemingly simple question on Stack Overflow, asking how to "Test if string is a number":http://stackoverflow.com/questions/5661466/test-if-string-is-a-number-in-ruby-on-rails/5661695.
+Finally, a technical article... This one caused by a seemingly simple question on Stack Overflow, asking how to "Test if string is a number":https://stackoverflow.com/questions/5661466/test-if-string-is-a-number-in-ruby-on-rails/5661695.
 
 It turns out that it's not entirely that simple to answer, and there are lot of apparently correct ideas, that all turn out to fail closer scrutiny.
 
-For those who just want the answer: As far as I can tell, the best method is the one proposed on "RosettaCode":http://rosettacode.org/wiki/Determine_if_a_string_is_numeric#Ruby and in the Stack Overflow question above:
+For those who just want the answer: As far as I can tell, the best method is the one proposed on "RosettaCode":https://rosettacode.org/wiki/Determine_if_a_string_is_numeric#Ruby and in the Stack Overflow question above:
 
 bc(ruby). class String
   def numeric?
