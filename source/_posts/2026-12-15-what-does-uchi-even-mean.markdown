@@ -5,7 +5,7 @@ categories:
 description: "Every web app has two sides. The part your customers see, the soto. And the part where you and your team actually run the business, the uchi."
 ---
 
-In October [we launched](/journal/2026/10/21/announcing-uchi/) the initial version of Uchi, our [premium admin panel framework for Rails](https://www.uchiadmin.com/). The name is a bit off from my usual naming, let's see if I can explain it.
+Uchi (うち) means "inside" or "home"; I named our [Rails admin framework](https://www.uchiadmin.com/) that, even though it's a bit off from my usual naming. Let me attempt to explain my reasons.
 
 <!--more-->
 
@@ -26,7 +26,7 @@ Every web application has two sides. There's the part your customers see, the so
 
 ## Uchi is the inside of your Rails app
 
-It also describes how Uchi fits into your [Rails](https://www.rubyonrails.org) application: It isn't a separate service bolted onto your app - It lives inside your Rails application and is just Rails. Your models, your conventions, your code, your home.
+It also describes how Uchi fits into your [Rails](https://rubyonrails.org) application: It isn't a separate service bolted onto your app - It lives inside your Rails application and is just Rails. Your models, your conventions, your code, your home.
 
 So that's the name: The inside of your app, where your own people work.
 

@@ -5,7 +5,7 @@ categories:
 description: "As someone who routinely has to figure out why a certain piece of code is like it is, I often read commit messages. And too often I am disappointed in them."
 published: true
 ---
-Commit messages are probably the most important piece of [documentation](http://mislav.uniqpath.com/2014/02/hidden-documentation/) we have. They are not to be taken lightly.
+Commit messages are probably the most important piece of [documentation](https://mislav.net/2014/02/hidden-documentation/) we have. They are not to be taken lightly.
 
 As someone who routinely has to figure out why a certain piece of code is like it is, I often read commit messages. And too often I am disappointed in them.
 
@@ -39,8 +39,8 @@ You also don't know which commits is going to be picked up by a team member some
 
 I am glad you asked, and luckily there inter webs doesn’t disappoint:
 
-* [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
-* [5 Useful Tips For A Better Commit Message](http://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message)
-* [GOV.UKs git style guide](https://github.com/alphagov/styleguides/blob/master/git.md#commit-messages)
-* [Stop Writing Rambling Commit Messages](http://stopwritingramblingcommitmessages.com/)
-* And then there’s [Linus Torvald being Linus Torvalds](https://github.com/torvalds/linux/pull/17#issuecomment-5659933)
+* [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+* [5 Useful Tips For A Better Commit Message](https://thoughtbot.com/blog/5-useful-tips-for-a-better-commit-message)
+* [GOV.UKs git style guide](https://gds-way.digital.cabinet-office.gov.uk/standards/source-code/working-with-git.html#commit-messages)
+* [Stop Writing Rambling Commit Messages](https://commit.style/)
+* And then there’s the Linux kernel’s guide to [describing your changes](https://www.kernel.org/doc/html/latest/process/submitting-patches.html#describe-your-changes)

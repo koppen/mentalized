@@ -6,14 +6,14 @@ categories:
 - projects
 - technology
 description: "Announcing our UI component library: A set of view components based on Flowbite."
-date: 2026-02-21
+last_modified_at: 2027-01-01
 ---
 
-[We](https://substancelab.dk)'re open sourcing our Flowbite component library, a set of view components, we're using in [Front Lobby](https://www.frontlobby.dk), [Skrift](https://www.skrift.eu), and a bunch of other projects, both internal and external.
+We're open sourcing [our Flowbite component library](https://flowbite-components.substancelab.com/), a set of view components, we're using in [Front Lobby](https://www.frontlobby.dk), [Skrift](https://www.skrift.eu), and a bunch of other projects, both internal and external.
 
 <!--more-->
 
-These days there's no shortage of UI kits for Rails. It seems [everybody](https://railsui.com/) [is building](https://railsdesigner.com/components/) [their own](https://railsblocks.com/) [design system](https://instrumental.dev/docs/ui-components) and selling a [component library](https://nitrokit.dev/) on top of it. We aren't that ambitious; we just want a gem we can include in all our projects and be off to the races, preferably open source so we don't have to bother with private gems.
+These days there's no shortage of UI kits for Rails. It seems [everybody](https://railsui.com/) [is building](https://railsdesigner.com/components/) [their own](https://railsblocks.com/) design system and selling a [component library](https://nitrokit.dev/) on top of it. We aren't that ambitious; we just want a gem we can include in all our projects and be off to the races, preferably open source so we don't have to bother with private gems.
 
 Enter [flowbite-components](https://flowbite-components.substancelab.com): UI components for your [Rails](https://rubyonrails.org) application, built on [ViewComponent](https://viewcomponent.org/), [Tailwind](https://tailwindcss.com), and [Flowbite](https://flowbite.com), licensed under an MIT license, and ready to use today.
 
@@ -70,6 +70,8 @@ Outside of that, I like the look and feel. Their [semantic classes](https://flow
 Today, we're officially releasing v0.2. Why not v1? We're still polishing and tweaking the API, so I am reluctant to commit to a v1 just yet.
 
 Also, we're really far behind the [full set of components](https://flowbite.com/docs/components/accordion/). I mean, [we only have 9 so far](https://flowbite-components.substancelab.com/docs/components/Flowbite), which doesn't really warrant a v1.
+
+**Added 2027-01-01**: As of [v0.5](https://rubygems.org/gems/flowbite-components/versions/0.5.0) we're now up to 18 components, counting the [9 different `Input`](https://flowbite-components.substancelab.com/docs/components/Flowbite::Input) field variants as one.
 
 ## The future
 
