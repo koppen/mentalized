@@ -69,7 +69,7 @@ This fails with the reported error message:
 
 > app/vendor/bundle/ruby/3.1.0/gems/mysql2-0.5.5/lib/mysql2/client.rb:151:in `_query': Mysql2::Error: Incorrect string value: '\xF0\x9F\x98\x84' for column 'description' at row 1 (ActiveRecord::StatementInvalid)
 
-Good('ish) news - at least we've got something reproducible and we can rule out browser-issues or any potentielt clientside problems.
+Good('ish) news - at least we've got something reproducible and we can rule out browser-issues or any potential clientside problems.
 
 - The column in the production database supports emojis (ie the `utf8mb4` character set).
 - We can insert emojis into the column using the `mysql` client.
@@ -87,7 +87,7 @@ Entry.create!(:description => "😄")
 #<Entry:0x000000010b50f120
 ```
 
-It actually creates the `Entry`` with an emoji in `description` without problems. This means we're dealing with a production-only issue and explains why we haven't caught it during development. While it's annoying to have a problem only in production, it does let us add a bit more knowledge:
+It actually creates the `Entry` with an emoji in `description` without problems. This means we're dealing with a production-only issue and explains why we haven't caught it during development. While it's annoying to have a problem only in production, it does let us add a bit more knowledge:
 
 - The column in the production database supports emojis (ie the `utf8mb4` character set).
 - We can insert emojis into the column using the `mysql` client.
