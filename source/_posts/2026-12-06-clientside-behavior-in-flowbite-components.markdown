@@ -4,6 +4,7 @@ categories:
 - flowbite-components
 - programming
 - projects
+description: "Modal, Drawer and Dropdown in flowbite-components need JavaScript. Here's how the Rails gem handles clientside behavior: an opt-in behavior: :stimulus option and a generator that copies Stimulus controllers into your app."
 ---
 So far, [Flowbite Components](https://flowbite-components.substancelab.com) have been able to just ship serverside code and markup. However, the upcoming release contains components that need clientside behavior. To satisfy the need for transitions and behavior we have to dip our toes into the cold and murky waters of JavaScript.
 
