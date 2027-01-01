@@ -9,7 +9,8 @@ layout: default
       Posted by
       <a href="/about/" rel="author">{{ site.author.name }}</a>
       on
-      <span class="timestamp">{{ page.date | date_to_long_string }}</span>
+      <time class="timestamp" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date_to_long_string }}</time>{% if page.last_modified_at %}
+      (updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date_to_long_string }}</time>){% endif %}
       in
       {% for category in page.categories %}
         <a href="/journal/{{category | slugify}}/">{{category}}</a>{% unless forloop.last %},{% endunless %}
